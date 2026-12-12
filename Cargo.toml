@@ -1,0 +1,12 @@
+[package]
+name = "property-avatar-pipeline"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+reqwest = { version = "0.12", features = ["blocking", "json", "rustls-tls"] }
+serde_json = "1"
+
+[[bin]]
+name = "avatar_pipeline"
+path = "src/avatar_pipeline.rs"
